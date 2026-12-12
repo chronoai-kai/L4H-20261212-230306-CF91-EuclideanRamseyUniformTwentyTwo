@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF91-EuclideanRamseyUniformTwentyTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every positive spacing ratio and every positive dimension, a two-coloring avoids red unit triples and blue twenty-two-term progressions at that ratio.",
+          "title": "Uniform avoidance of twenty-two-term progressions",
+          "value": "Uniform avoidance of twenty-two-term progressions."
+        },
+        "zh": {
+          "statement": "对所有正维数与正间距比，存在双色着色，避开红色单位间距三项等差数列和该间距的蓝色二十二项等差数列。",
+          "title": "二十二项等差数列的一致规避",
+          "value": "二十二项等差数列的一致规避。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Theorem 1.1, page 2",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "d44b5233b5f3984f00adfe699e6b91f6557ddc81",
+        "sha256": "188c7506eb2f3914b464475fe074c17a8b780995e700028c7592e59b9d1d09a8"
+      },
+      "state": "preparing",
+      "target_digest": "a2ed671a81a2cea8409f3704c107ce2432605329fe10b1254df4683172c5e61f"
+    }
+  }
 }
