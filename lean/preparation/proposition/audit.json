@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is included and dimension zero is excluded. The positive ratio has no uniform lower bound.",
+      "clause": "source-claim",
+      "conclusion": "Each red triple has a blue point and each blue progression with twenty-two terms has a red point.",
+      "definitions": "The map to Bool colors all Euclidean points. A nonmatching color witness in each progression expresses avoidance.",
+      "dependencies": "Mathlib EuclideanSpace, its norm and scalar action, natural-indexed finite sets and Boolean-valued functions suffice.",
+      "hypotheses": "The red step norm equals one and the blue step norm equals the positive real ratio. Both step vectors are nonzero.",
+      "nonvacuity": "In dimension one choose a unit coordinate vector and scale it by any positive ratio to realize both step norms.",
+      "quantifiers": "The spacing ratio and positive dimension are universal, and a separate coloring may depend on both.",
+      "scope_and_credit": "The complete uniform bound is Theorem 1.1 of Leung and Yip. Currier, Moore and Yip supply the earlier longer bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "07b8ebf0789288190efb7099759919be562ce44b9f9e51dfab431b2ef6e50c98",
+  "repository": "lean4human/L4H-20261212-230306-CF91-EuclideanRamseyUniformTwentyTwo",
+  "reviewer_operation": "site-review-U3mn5Jodwg-ZDSaF5LmaqJs0tEH11P-8xUofR-Q3njo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 2 Theorem 1.1 quantifies positive dimensions and positive blue spacing. The target expresses both required exclusions on every base point and common difference vector.",
+  "source_digest": "188c7506eb2f3914b464475fe074c17a8b780995e700028c7592e59b9d1d09a8",
+  "target_id": "proposition"
+}
