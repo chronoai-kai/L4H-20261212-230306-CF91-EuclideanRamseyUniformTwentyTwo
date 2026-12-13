@@ -1,7 +1,8 @@
-import TwentyTwoHalf
+import RatGap
+import AffineHalf
 
 theorem half_spacing_exact : ramseyMaxGap 29 22 (1/2) = 17/3 := by
-  apply le_antisymm TwentyTwoHalf.gap_le
+  apply le_antisymm AffineHalf.gap_le
   let β : ℚ := (29 : ℚ)*4/(8-2 : ℕ)-(1/2 : ℚ)*(2+8 : ℕ)
   have hval : ratGap 29 22 (1/2) β = 17/3 := by
     decide +kernel

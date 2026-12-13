@@ -1,4 +1,5 @@
-import IntegerMaximum
+import CollisionInt
+import RatGap
 
 theorem twentyTwo_integer_maximum_ge (p : ℕ) (U boundNum : ℤ) (D boundDen : ℕ)
     (hp : 0 < p) (hD : 0 < D) (hb : 0 < boundDen) (i j h : ℕ) (hij : i < j)
